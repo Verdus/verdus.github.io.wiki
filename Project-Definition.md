@@ -3,7 +3,7 @@ I really enjoy the background color of my site.
 
 
 ## What can be improved?
-PNG image is grainy. And garbage.
+PNG image is grainy. And garbage.  
 Navigation is difficult to read.
 
 
