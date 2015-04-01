@@ -7,7 +7,7 @@ The mouse over effect that brings my description of the project was well done, b
 PNG image is grainy. And garbage.  
 Navigation is difficult to read.  
 Why is there a picture right next to the text? That looks sketchy.  
-GET RID OF THE COLUMNS AND FIND A BETTER METHOD!
+GET RID OF THE COLUMNS AND FIND A BETTER METHOD!  
 The layout of the site is poor. Best find a better layout by looking at well designed sites.
 
 ## Who is your audience?
